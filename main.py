@@ -17,4 +17,7 @@ if __name__ == '__main__':
 #test
 
 def text():
-    return 0
+    return 1
+
+def test_function():
+    return 1

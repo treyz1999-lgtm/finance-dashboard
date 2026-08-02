@@ -1,0 +1,198 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="7a6a6dfa-484b-40ac-b593-bf690d640c1c" name="Changes" comment="inital commit" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="EmbeddingIndexingInfo">
+    <option name="cachedIndexableFilesCount" value="5" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Python Script" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;treyz1999-lgtm&quot;
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/treyz1999-lgtm/finance-dashboard.git&quot;,
+    &quot;accountId&quot;: &quot;340a4ff2-75e5-43d6-87e8-e876fd34d2fa&quot;
+  }
+}</component>
+  <component name="McpProjectServerCommands">
+    <commands />
+    <urls />
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.0000000885318587" />
+      <entry key="MS500" value="1.0566486458622084" />
+      <entry key="S2" value="2.283396472811289" />
+      <entry key="S5" value="3.9023961496910142" />
+      <entry key="S10" value="6.009576712813305" />
+      <entry key="S30" value="14.195126562600397" />
+      <entry key="S60" value="24.56378238363414" />
+      <entry key="M2" value="43.74011619257214" />
+      <entry key="M5" value="82.17483172102871" />
+      <entry key="M10" value="110.67700533521322" />
+      <entry key="M15" value="123.7718358281427" />
+      <entry key="M30" value="139.35484053999537" />
+      <entry key="H1" value="148.25346849061734" />
+      <entry key="H2" value="153.01507057250402" />
+      <entry key="H4" value="155.47887387484462" />
+      <entry key="D1" value="157.57576653174885" />
+      <entry key="W1" value="157.93929527841976" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="2.231062473519273E-115" />
+      <entry key="S2" value="2.1733412993994297E-29" />
+      <entry key="S5" value="3.4265034627849685E-12" />
+      <entry key="S10" value="1.8512042702027784E-6" />
+      <entry key="S30" value="0.01281028074890663" />
+      <entry key="S60" value="0.14063484643170718" />
+      <entry key="M2" value="0.601011779804049" />
+      <entry key="M5" value="1.7525422673433506" />
+      <entry key="M10" value="2.616945496881799" />
+      <entry key="M15" value="3.006704243334589" />
+      <entry key="M30" value="3.4634937728514115" />
+      <entry key="H1" value="3.7208956137579547" />
+      <entry key="H2" value="3.857615062959823" />
+      <entry key="H4" value="3.9280837455286695" />
+      <entry key="D1" value="3.9879120783088595" />
+      <entry key="W1" value="3.9982706411910662" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="0.030185593431858386" />
+      <entry key="MS500" value="0.5451331898782744" />
+      <entry key="S2" value="2.045942921654534" />
+      <entry key="S5" value="3.76084988000898" />
+      <entry key="S10" value="5.924023436705495" />
+      <entry key="S30" value="14.17395695724273" />
+      <entry key="S60" value="24.68455749622871" />
+      <entry key="M2" value="44.32607428574721" />
+      <entry key="M5" value="83.91483899663217" />
+      <entry key="M10" value="113.28490817622989" />
+      <entry key="M15" value="126.77163836369799" />
+      <entry key="M30" value="142.81435937900898" />
+      <entry key="H1" value="151.9722263713082" />
+      <entry key="H2" value="156.87157651058553" />
+      <entry key="H4" value="159.40639263723767" />
+      <entry key="D1" value="161.56358296769835" />
+      <entry key="W1" value="161.93755221979512" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 0,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3HNKLEWybnPTYAr4wdjFmrMIc6e" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.MCP Project settings loaded": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "ignore.virus.scanning.warn.message": "true",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm"
+  }
+}]]></component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-python-sdk-c59985aa861c-c2ffad84badb-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-261.24374.152" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="7a6a6dfa-484b-40ac-b593-bf690d640c1c" name="Changes" comment="" />
+      <created>1785703028373</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1785703028373</updated>
+    </task>
+    <task id="LOCAL-00001" summary="inital commit">
+      <option name="closed" value="true" />
+      <created>1785703172157</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1785703172157</updated>
+    </task>
+    <task id="LOCAL-00002" summary="inital commit">
+      <option name="closed" value="true" />
+      <created>1785703349144</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1785703349144</updated>
+    </task>
+    <task id="LOCAL-00003" summary="inital commit">
+      <option name="closed" value="true" />
+      <created>1785703445864</created>
+      <option name="number" value="00003" />
+      <option name="presentableId" value="LOCAL-00003" />
+      <option name="project" value="LOCAL" />
+      <updated>1785703445864</updated>
+    </task>
+    <option name="localTasksCounter" value="4" />
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="OPEN_GENERIC_TABS">
+      <map>
+        <entry key="cd83f3e2-75ba-42c8-97c9-d921679c568f" value="TOOL_WINDOW" />
+      </map>
+    </option>
+    <option name="TAB_STATES">
+      <map>
+        <entry key="cd83f3e2-75ba-42c8-97c9-d921679c568f">
+          <value>
+            <State>
+              <option name="CUSTOM_BOOLEAN_PROPERTIES">
+                <map>
+                  <entry key="Show.Git.Branches" value="false" />
+                </map>
+              </option>
+            </State>
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="inital commit" />
+    <option name="LAST_COMMIT_MESSAGE" value="inital commit" />
+  </component>
+</project>
