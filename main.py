@@ -51,7 +51,7 @@ def load_transactions(file):
         st.write(df)
         return categorize_transactions(df)
 
-    except exception as e:
+    except Exception as e:
         st.error(f'Error with file: {str(e)}')
         return None
 
