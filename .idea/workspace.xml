@@ -4,10 +4,9 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="7a6a6dfa-484b-40ac-b593-bf690d640c1c" name="Changes" comment="v1 finance dashboard - manual categorization">
+    <list default="true" id="7a6a6dfa-484b-40ac-b593-bf690d640c1c" name="Changes" comment="fix exception error and generate read me">
+      <change afterPath="$PROJECT_DIR$/fake_finance_transactions_1500.csv" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/main.py" beforeDir="false" afterPath="$PROJECT_DIR$/main.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -15,7 +14,7 @@
     <option name="LAST_RESOLUTION" value="IGNORE" />
   </component>
   <component name="EmbeddingIndexingInfo">
-    <option name="cachedIndexableFilesCount" value="7" />
+    <option name="cachedIndexableFilesCount" value="10" />
   </component>
   <component name="FileTemplateManagerImpl">
     <option name="RECENT_TEMPLATES">
@@ -45,61 +44,61 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.541521029333502" />
-      <entry key="MS500" value="2.911008987869225" />
-      <entry key="S2" value="9.007740321314863" />
-      <entry key="S5" value="19.028521514493804" />
-      <entry key="S10" value="26.364779869026925" />
-      <entry key="S30" value="33.50607675498841" />
-      <entry key="S60" value="35.77789963774293" />
-      <entry key="M2" value="37.58698083864625" />
-      <entry key="M5" value="44.446362581142736" />
-      <entry key="M10" value="66.70633708271335" />
-      <entry key="M15" value="91.37911047880965" />
-      <entry key="M30" value="147.7008546406822" />
-      <entry key="H1" value="229.01597392833605" />
-      <entry key="H2" value="343.4669978192166" />
-      <entry key="H4" value="456.49578346162446" />
-      <entry key="D1" value="607.0245269222095" />
-      <entry key="W1" value="640.215362446949" />
+      <entry key="MS100" value="1.0003552952259824" />
+      <entry key="MS500" value="1.2942171134802858" />
+      <entry key="S2" value="3.2723911359502496" />
+      <entry key="S5" value="6.435823202891661" />
+      <entry key="S10" value="8.998183402896213" />
+      <entry key="S30" value="16.687414280741834" />
+      <entry key="S60" value="26.390730168731537" />
+      <entry key="M2" value="36.277302566032944" />
+      <entry key="M5" value="49.78969289521742" />
+      <entry key="M10" value="73.74562499564924" />
+      <entry key="M15" value="98.87517014464555" />
+      <entry key="M30" value="156.20317485680437" />
+      <entry key="H1" value="238.51054366863568" />
+      <entry key="H2" value="353.8319855341701" />
+      <entry key="H4" value="467.7425681643315" />
+      <entry key="D1" value="619.6355527071893" />
+      <entry key="W1" value="653.1567451156495" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
       <entry key="MS500" value="0.0" />
-      <entry key="S2" value="1.9796148745897704E-131" />
-      <entry key="S5" value="6.131007881193914E-53" />
-      <entry key="S10" value="1.0365538844311746E-26" />
-      <entry key="S30" value="3.884445082528026E-9" />
-      <entry key="S60" value="1.1355179300357353E-4" />
-      <entry key="M2" value="0.024418624777019875" />
-      <entry key="M5" value="0.8578612574448773" />
-      <entry key="M10" value="3.314970083840049" />
-      <entry key="M15" value="5.3738552310117615" />
-      <entry key="M30" value="9.002250496352113" />
-      <entry key="H1" value="12.799719361926849" />
-      <entry key="H2" value="17.36975896227175" />
-      <entry key="H4" value="21.731255048627293" />
-      <entry key="D1" value="27.504947305070633" />
-      <entry key="W1" value="28.778064874394396" />
+      <entry key="S2" value="1.9478153603796848E-143" />
+      <entry key="S5" value="9.654253662339388E-58" />
+      <entry key="S10" value="4.113251824918151E-29" />
+      <entry key="S30" value="6.149787712220752E-10" />
+      <entry key="S60" value="4.518138767557182E-5" />
+      <entry key="M2" value="0.015402952852419119" />
+      <entry key="M5" value="0.7134608856487161" />
+      <entry key="M10" value="3.023125456878891" />
+      <entry key="M15" value="5.0536326203693" />
+      <entry key="M30" value="8.72991360467435" />
+      <entry key="H1" value="12.604623384579043" />
+      <entry key="H2" value="17.236873918130467" />
+      <entry key="H4" value="21.647969404730198" />
+      <entry key="D1" value="27.487350270076778" />
+      <entry key="W1" value="28.775433932007832" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="1.489524138603923" />
-      <entry key="MS500" value="2.8937970305051697" />
-      <entry key="S2" value="8.996459741901587" />
-      <entry key="S5" value="19.01904243748274" />
-      <entry key="S10" value="26.358166143382057" />
-      <entry key="S30" value="33.502857949425206" />
-      <entry key="S60" value="35.77451123559772" />
-      <entry key="M2" value="37.606954203381356" />
-      <entry key="M5" value="45.29051820486511" />
-      <entry key="M10" value="69.99214141035242" />
-      <entry key="M15" value="96.7183995850463" />
-      <entry key="M30" value="156.67014951790648" />
-      <entry key="H1" value="241.78976397619195" />
-      <entry key="H2" value="360.818165974476" />
-      <entry key="H4" value="478.21519261439386" />
-      <entry key="D1" value="634.5269611614159" />
-      <entry key="W1" value="668.9930517345351" />
+      <entry key="MS100" value="0.9797682435487097" />
+      <entry key="MS500" value="1.2886332807586018" />
+      <entry key="S2" value="3.268641467033453" />
+      <entry key="S5" value="6.43288640919197" />
+      <entry key="S10" value="8.996125772630075" />
+      <entry key="S30" value="16.686036119525728" />
+      <entry key="S60" value="26.388917861901938" />
+      <entry key="M2" value="36.289661483728345" />
+      <entry key="M5" value="50.491657166221" />
+      <entry key="M10" value="76.74210306739455" />
+      <entry key="M15" value="103.89626343523253" />
+      <entry key="M30" value="164.90111329812947" />
+      <entry key="H1" value="251.08962468936144" />
+      <entry key="H2" value="371.0504067345441" />
+      <entry key="H4" value="489.3787350037108" />
+      <entry key="D1" value="647.1203911742513" />
+      <entry key="W1" value="681.9318034459051" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -111,24 +110,30 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent">{
-  &quot;keyToString&quot;: {
-    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.MCP Project settings loaded&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
-    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
-    &quot;ignore.virus.scanning.warn.message&quot;: &quot;true&quot;,
-    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
-    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
-    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
-    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
-    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.MCP Project settings loaded": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "git-widget-placeholder": "main",
+    "ignore.virus.scanning.warn.message": "true",
+    "last_opened_file_path": "C:/Users/Torei/Documents/finanace-dashboard",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm"
   }
-}</component>
+}]]></component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="C:\Users\Torei\Documents\finanace-dashboard" />
+    </key>
+  </component>
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
@@ -184,7 +189,15 @@
       <option name="project" value="LOCAL" />
       <updated>1785733445835</updated>
     </task>
-    <option name="localTasksCounter" value="6" />
+    <task id="LOCAL-00006" summary="fix exception error and generate read me">
+      <option name="closed" value="true" />
+      <created>1785734048073</created>
+      <option name="number" value="00006" />
+      <option name="presentableId" value="LOCAL-00006" />
+      <option name="project" value="LOCAL" />
+      <updated>1785734048073</updated>
+    </task>
+    <option name="localTasksCounter" value="7" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -215,6 +228,7 @@
   <component name="VcsManagerConfiguration">
     <MESSAGE value="inital commit" />
     <MESSAGE value="v1 finance dashboard - manual categorization" />
-    <option name="LAST_COMMIT_MESSAGE" value="v1 finance dashboard - manual categorization" />
+    <MESSAGE value="fix exception error and generate read me" />
+    <option name="LAST_COMMIT_MESSAGE" value="fix exception error and generate read me" />
   </component>
 </project>
