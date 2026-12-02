@@ -1,0 +1,302 @@
+{
+  "schemaVersion": 1,
+  "baseRevision": "97c748927cf5f6adfe8dc366e318261ea89b963e",
+  "dirty": true,
+  "utc": "2026-12-02T19:33:14.311131+00:00",
+  "python": "3.14.6",
+  "os": "Windows-11-10.0.26200-SP0",
+  "sourceSha256": "e9febeadfa7ff4a8928deaec200b1d205ecd21cc7ca51595d2e91cd22de8b5b3",
+  "dependencies": {
+    "pandas": "3.0.5",
+    "streamlit": "1.60.0"
+  },
+  "layer": "original AST-extracted functions; stub UI/session; fictional rule/temp files; AppTest startup separately",
+  "checks": [
+    {
+      "name": "rules save/reload",
+      "passed": true
+    },
+    {
+      "name": "11 labeled row assignments",
+      "passed": true,
+      "expected": [
+        "Housing",
+        "Food",
+        "Food",
+        "Travel",
+        "Uncategorized",
+        "Uncategorized",
+        "Food",
+        "Uncategorized",
+        "Uncategorized",
+        "Travel",
+        "Uncategorized"
+      ],
+      "actual": [
+        "Housing",
+        "Food",
+        "Food",
+        "Travel",
+        "Uncategorized",
+        "Uncategorized",
+        "Food",
+        "Uncategorized",
+        "Uncategorized",
+        "Travel",
+        "Uncategorized"
+      ]
+    },
+    {
+      "name": "debit total reconciles fixture inclusion",
+      "passed": true,
+      "expected": "1028.00",
+      "actual": 1028.0
+    },
+    {
+      "name": "credit total reconciles case-sensitive labels",
+      "passed": true,
+      "expected": "2100.00",
+      "actual": 2100.0
+    },
+    {
+      "name": "load error observed: numeric-only amount column",
+      "passed": true,
+      "errors": [
+        "Error with file: Can only use .str accessor with string values, not floating"
+      ],
+      "policy": "Current whole-file load error; not row-level recovery."
+    },
+    {
+      "name": "load error observed: null details",
+      "passed": true,
+      "errors": [
+        "Error with file: 'float' object has no attribute 'lower'"
+      ],
+      "policy": "Current whole-file load error; not row-level recovery."
+    },
+    {
+      "name": "load error observed: invalid date",
+      "passed": true,
+      "errors": [
+        "Error with file: time data \"wrong\" doesn't match format \"%d %b %Y\". You might want to try:\n    - passing `format` if your strings have a consistent format;\n    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;\n    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this."
+      ],
+      "policy": "Current whole-file load error; not row-level recovery."
+    },
+    {
+      "name": "load error observed: missing amount",
+      "passed": true,
+      "errors": [
+        "Error with file: 'Amount'"
+      ],
+      "policy": "Current whole-file load error; not row-level recovery."
+    },
+    {
+      "name": "load error observed: empty file",
+      "passed": true,
+      "errors": [
+        "Error with file: No columns to parse from file"
+      ],
+      "policy": "Current whole-file load error; not row-level recovery."
+    },
+    {
+      "name": "conflicting rule last category wins after reload",
+      "passed": true,
+      "actual": "Other",
+      "ruleOrder": [
+        "Uncategorized",
+        "Food",
+        "Housing",
+        "Travel",
+        "Other"
+      ]
+    },
+    {
+      "name": "Streamlit initial screen without upload",
+      "passed": true,
+      "exceptions": []
+    }
+  ],
+  "fixture": [
+    {
+      "Date": "01 Dec 2026",
+      "Details": "rent",
+      "Amount": "1,000.00",
+      "Debit/Credit": "Debit",
+      "Currency": "USD",
+      "Status": "Posted"
+    },
+    {
+      "Date": "01 Dec 2026",
+      "Details": " COFFEE ",
+      "Amount": "5.25",
+      "Debit/Credit": "Debit",
+      "Currency": "USD",
+      "Status": "Posted"
+    },
+    {
+      "Date": "01 Dec 2026",
+      "Details": "coffee",
+      "Amount": "5.25",
+      "Debit/Credit": "Debit",
+      "Currency": "USD",
+      "Status": "Posted"
+    },
+    {
+      "Date": "01 Dec 2026",
+      "Details": "bus",
+      "Amount": "2.50",
+      "Debit/Credit": "Debit",
+      "Currency": "USD",
+      "Status": "Posted"
+    },
+    {
+      "Date": "01 Dec 2026",
+      "Details": "coffee #123",
+      "Amount": "7.00",
+      "Debit/Credit": "Debit",
+      "Currency": "USD",
+      "Status": "Posted"
+    },
+    {
+      "Date": "01 Dec 2026",
+      "Details": "unknown",
+      "Amount": "10.00",
+      "Debit/Credit": "Debit",
+      "Currency": "USD",
+      "Status": "Posted"
+    },
+    {
+      "Date": "01 Dec 2026",
+      "Details": "coffee",
+      "Amount": "-5.00",
+      "Debit/Credit": "Debit",
+      "Currency": "USD",
+      "Status": "Posted"
+    },
+    {
+      "Date": "01 Dec 2026",
+      "Details": "salary",
+      "Amount": "2,000.00",
+      "Debit/Credit": "Credit",
+      "Currency": "USD",
+      "Status": "Posted"
+    },
+    {
+      "Date": "01 Dec 2026",
+      "Details": "gift",
+      "Amount": "100.00",
+      "Debit/Credit": "Credit",
+      "Currency": "USD",
+      "Status": "Posted"
+    },
+    {
+      "Date": "01 Dec 2026",
+      "Details": "bus",
+      "Amount": "3.00",
+      "Debit/Credit": "Debit",
+      "Currency": "EUR",
+      "Status": "Pending"
+    },
+    {
+      "Date": "01 Dec 2026",
+      "Details": "other",
+      "Amount": "9.00",
+      "Debit/Credit": "credit",
+      "Currency": "USD",
+      "Status": "Posted"
+    }
+  ],
+  "rules": {
+    "Uncategorized": [],
+    "Food": [
+      "coffee"
+    ],
+    "Housing": [
+      "rent"
+    ],
+    "Travel": [
+      "bus"
+    ]
+  },
+  "ruleCoverage": {
+    "rows": 11,
+    "matched": 6,
+    "unmatched": 5,
+    "labeledMatchesCorrect": true,
+    "scope": "exact fictional fixture; not general classification accuracy"
+  },
+  "summaryInclusion": {
+    "debitRows": 8,
+    "creditRows": 2,
+    "unrecognizedLabelRows": 1,
+    "categoryDebitTotals": {
+      "Food": 5.5,
+      "Housing": 1000.0,
+      "Travel": 5.5,
+      "Uncategorized": 17.0
+    },
+    "limitation": "EUR Pending debit included without conversion/status filtering; lowercase credit excluded."
+  },
+  "timings": {
+    "100": {
+      "rows": 100,
+      "categoriesIncludingUncategorized": 4,
+      "activeRules": 3,
+      "samples": 10,
+      "warmups": 1,
+      "medianMs": 11.675650000000001,
+      "p95Ms": 12.2359,
+      "rawMs": [
+        11.6584,
+        10.4955,
+        11.9778,
+        12.117,
+        12.1914,
+        11.2341,
+        10.8508,
+        11.1049,
+        11.6929,
+        12.2359
+      ],
+      "boundary": "categorization only; DataFrame construction, CSV parsing and UI excluded"
+    },
+    "1000": {
+      "rows": 1000,
+      "categoriesIncludingUncategorized": 4,
+      "activeRules": 3,
+      "samples": 10,
+      "warmups": 1,
+      "medianMs": 109.00765,
+      "p95Ms": 112.8725,
+      "rawMs": [
+        109.9298,
+        111.5623,
+        108.9996,
+        112.8725,
+        108.6178,
+        109.6092,
+        104.3752,
+        106.8589,
+        109.0157,
+        107.4456
+      ],
+      "boundary": "categorization only; DataFrame construction, CSV parsing and UI excluded"
+    }
+  },
+  "corruptRuleFileObservation": {
+    "exceptions": [
+      "Expecting property name enclosed in double quotes: line 1 column 2 (char 1)"
+    ],
+    "handled": false
+  },
+  "summary": {
+    "checks": 11,
+    "passed": 11,
+    "failed": 0
+  },
+  "limitations": [
+    "No browser upload/editor/rerun interaction verification; initial-screen AppTest only.",
+    "No personal categories.json read or modified. Rules/currency/status behavior is literal existing code, not ML or financial accuracy.",
+    "Corrupt JSON bootstrap failure, numeric-only CSV loader limitation and conflicting-rule precedence retained; no fixes."
+  ]
+}

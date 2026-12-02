@@ -1,1 +1,5 @@
 .idea/
+
+# Local evidence diagnostics
+*.log
+tools/__pycache__/
